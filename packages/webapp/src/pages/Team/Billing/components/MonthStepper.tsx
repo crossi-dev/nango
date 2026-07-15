@@ -24,7 +24,7 @@ const VARIANTS = {
         Next: ArrowRight,
         container: 'flex items-center',
         label: 'text-text-secondary text-body-small-regular min-w-28 text-center whitespace-nowrap',
-        tooltipSpan: 'inline-flex'
+        tooltipSpan: 'inline-flex rounded-[2px] focus-visible:outline-none focus-visible:shadow-focus-outline-default'
     }
 } as const;
 
